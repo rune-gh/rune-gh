@@ -1,10 +1,13 @@
 <h3 align="center">Hi, I'm Daniel.</h3>
 
 <p align="center">
-  I'm at UCLA. I've fixed bugs in
-  <a href="https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3Arune-gh+is%3Amerged">T3 Code</a>,
-  <a href="https://github.com/NVIDIA/gpu-operator/pull/3013">NVIDIA GPU Operator</a>, and
-  <a href="https://github.com/SunshineStream/Sunshine/pull/5914">Sunshine</a>.
+  I'm a student at UCLA. I've fixed bugs in
+  <a href="https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3Arune-gh+is%3Amerged">T3&nbsp;Code</a>,
+  <a href="https://github.com/NVIDIA/gpu-operator/pull/3013">NVIDIA GPU Operator</a>, and&nbsp;<a href="https://github.com/SunshineStream/Sunshine/pull/5914">Sunshine</a>.
+</p>
+
+<p align="center">
+  <a href="https://github.com/search?q=author%3Arune-gh+is%3Apr+is%3Amerged+is%3Apublic&amp;type=pullrequests">600+ merged PRs across 110+ public repos</a>
 </p>
 
 <p align="center">
