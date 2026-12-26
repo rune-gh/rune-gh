@@ -3,7 +3,9 @@
 <p align="center">
   I'm a student at UCLA. I've fixed bugs in
   <a href="https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3Arune-gh+is%3Amerged">T3&nbsp;Code</a>,
-  <a href="https://github.com/NVIDIA/gpu-operator/pull/3013">NVIDIA GPU Operator</a>, and&nbsp;<a href="https://github.com/SunshineStream/Sunshine/pull/5914">Sunshine</a>.
+  <a href="https://github.com/NVIDIA/gpu-operator/pull/3013">NVIDIA&nbsp;GPU&nbsp;Operator</a>,
+  <a href="https://github.com/SunshineStream/Sunshine/pull/5914">Sunshine</a>,
+  <a href="https://github.com/rclone/rclone/pull/10108">rclone</a>, and&nbsp;<a href="https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Arune-gh+is%3Amerged">Nuclei</a>.
 </p>
 
 <p align="center">
