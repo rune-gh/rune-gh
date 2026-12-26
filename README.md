@@ -18,19 +18,6 @@
   <a href="https://github.com/rclone/rclone/pull/10108"><img src="assets/rclone.png" width="13%" alt="rclone" /></a>
 </p>
 
----
-
-<h2 align="center"><a href="https://github.com/latch-remote/latch">Latch</a></h2>
-
-<p align="center">
-  <a href="https://github.com/latch-remote/latch"><img src="assets/stream.png" width="100%" alt="A desktop streams a mountain sunset to a laptop through Latch" /></a>
-</p>
-
-<p align="center">
-  Stream games and desktops between Windows, macOS, and Linux over Tailscale.<br />
-  I built the <a href="https://github.com/latch-remote/latch/pull/30">Rust streaming engine</a> and cut median keypress-to-decode time by <a href="https://github.com/latch-remote/latch/tree/main/docs/measurements/2026-10-31/on-pr32">29% in the 1080p60 benchmark</a>.
-</p>
-
 ### Selected contributions
 
 - [**T3 Code**](https://github.com/pingdotgg/t3code/pull/44605) · Preserved model settings when Cursor delegates a task over MCP.
